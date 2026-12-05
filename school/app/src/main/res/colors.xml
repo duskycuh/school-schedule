@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Три набора цветов: тёмный, светлый, тёплый. Выбор — Colors.apply(). -->
+    <color name="dark_bg">#0A0A0B</color>
+    <color name="dark_surface">#17171A</color>
+    <color name="dark_surface_hi">#1F1F23</color>
+    <color name="dark_line">#27272C</color>
+    <color name="dark_text">#F2F2F3</color>
+    <color name="dark_text_dim">#8B8B91</color>
+    <color name="dark_text_faint">#5C5C63</color>
+
+    <color name="light_bg">#F4F4F5</color>
+    <color name="light_surface">#FFFFFF</color>
+    <color name="light_surface_hi">#ECECEE</color>
+    <color name="light_line">#DDDDE1</color>
+    <color name="light_text">#121214</color>
+    <color name="light_text_dim">#5E5E66</color>
+    <color name="light_text_faint">#8A8A92</color>
+
+    <color name="warm_bg">#17130F</color>
+    <color name="warm_surface">#221D17</color>
+    <color name="warm_surface_hi">#2C251D</color>
+    <color name="warm_line">#342C23</color>
+    <color name="warm_text">#F0E6D8</color>
+    <color name="warm_text_dim">#A79A86</color>
+    <color name="warm_text_faint">#6F6557</color>
+
+    <color name="accent_good">#7FD1A2</color>
+    <color name="warn">#D9A566</color>
+</resources>

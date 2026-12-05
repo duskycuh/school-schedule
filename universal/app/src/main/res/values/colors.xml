@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Тёмная тема (значения по умолчанию для @color/...) -->
+    <color name="bg">#0A0A0B</color>
+    <color name="bg_elev">#121214</color>
+    <color name="card">#17171A</color>
+    <color name="card_hi">#1F1F23</color>
+    <color name="line">#27272C</color>
+    <color name="text">#F2F2F3</color>
+    <color name="dim">#8B8B91</color>
+    <color name="faint">#5C5C63</color>
+    <color name="accent">#EDEDEF</color>
+    <color name="good">#7FD1A2</color>
+    <color name="warn">#D9A566</color>
+    <color name="bad">#DE7A7A</color>
+
+    <!-- Светлая тема -->
+    <color name="light_bg">#F4F4F5</color>
+    <color name="light_bg_elev">#FFFFFF</color>
+    <color name="light_card">#FFFFFF</color>
+    <color name="light_card_hi">#ECECEE</color>
+    <color name="light_line">#DDDDE1</color>
+    <color name="light_text">#121214</color>
+    <color name="light_dim">#5E5E66</color>
+    <color name="light_faint">#8A8A92</color>
+    <color name="light_accent">#121214</color>
+    <color name="light_good">#1F8A4C</color>
+    <color name="light_warn">#A9701A</color>
+    <color name="light_bad">#B84444</color>
+
+    <!-- Тёплая тема -->
+    <color name="warm_bg">#17130F</color>
+    <color name="warm_bg_elev">#1E1A15</color>
+    <color name="warm_card">#221D17</color>
+    <color name="warm_card_hi">#2C251D</color>
+    <color name="warm_line">#342C23</color>
+    <color name="warm_text">#F0E6D8</color>
+    <color name="warm_dim">#A79A86</color>
+    <color name="warm_faint">#6F6557</color>
+    <color name="warm_accent">#F0E6D8</color>
+    <color name="warm_good">#9BC19A</color>
+    <color name="warm_warn">#D9A566</color>
+    <color name="warm_bad">#D98080</color>
+</resources>

@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!--
+      Тема приложения держится на этих атрибутах: и XML-разметка, и Java-код
+      читают один и тот же цвет через ?attr/... — поэтому смена темы перекрашивает всё.
+    -->
+    <attr name="app_bg" format="color" />
+    <attr name="app_bg_elev" format="color" />
+    <attr name="app_card" format="color" />
+    <attr name="app_card_hi" format="color" />
+    <attr name="app_line" format="color" />
+    <attr name="app_text" format="color" />
+    <attr name="app_dim" format="color" />
+    <attr name="app_faint" format="color" />
+    <attr name="app_accent" format="color" />
+    <attr name="app_good" format="color" />
+    <attr name="app_warn" format="color" />
+    <attr name="app_bad" format="color" />
+</resources>

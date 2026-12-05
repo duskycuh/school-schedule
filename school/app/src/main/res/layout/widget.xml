@@ -1,0 +1,124 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@drawable/widget_bg"
+    android:orientation="vertical"
+    android:padding="16dp">
+
+    <!-- Верх: часы слева, дата и класс справа -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:gravity="center_vertical">
+
+        <TextView
+            android:id="@+id/wClock"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="--:--"
+            android:textSize="22sp"
+            android:fontFamily="sans-serif-light"
+            android:textColor="#F2F2F3" />
+
+        <TextView
+            android:id="@+id/wDate"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:layout_marginStart="8dp"
+            android:text=""
+            android:textSize="10sp"
+            android:maxLines="1"
+            android:textColor="#5C5C63" />
+
+        <TextView
+            android:id="@+id/wGrade"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text=""
+            android:textSize="10sp"
+            android:maxLines="1"
+            android:textColor="#8B8B91" />
+    </LinearLayout>
+
+    <!-- Отсчёт -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:gravity="bottom"
+        android:layout_marginTop="2dp">
+
+        <TextView
+            android:id="@+id/wTime"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="--"
+            android:textSize="30sp"
+            android:textStyle="bold"
+            android:textColor="#F2F2F3" />
+
+        <TextView
+            android:id="@+id/wLabel"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="6dp"
+            android:layout_marginBottom="5dp"
+            android:text="ДО ЗВОНКА"
+            android:textSize="9sp"
+            android:letterSpacing="0.1"
+            android:textColor="#5C5C63" />
+    </LinearLayout>
+
+    <!-- Полоса прогресса -->
+    <ProgressBar
+        android:id="@+id/wProgress"
+        style="?android:attr/progressBarStyleHorizontal"
+        android:layout_width="match_parent"
+        android:layout_height="2dp"
+        android:layout_marginTop="4dp"
+        android:max="100"
+        android:progress="0"
+        android:progressDrawable="@drawable/widget_progress" />
+
+    <ImageView
+        android:layout_width="match_parent"
+        android:layout_height="1dp"
+        android:layout_marginTop="10dp"
+        android:layout_marginBottom="7dp"
+        android:src="@android:color/transparent"
+        android:background="#24242A"
+        android:contentDescription="@null" />
+
+    <TextView
+        android:id="@+id/wNext"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text=""
+        android:textSize="13sp"
+        android:textStyle="bold"
+        android:maxLines="1"
+        android:textColor="#F2F2F3" />
+
+    <TextView
+        android:id="@+id/wSub"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text=""
+        android:textSize="10sp"
+        android:maxLines="1"
+        android:textColor="#8B8B91" />
+
+    <TextView
+        android:id="@+id/wNote"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="5dp"
+        android:text=""
+        android:textSize="10sp"
+        android:maxLines="2"
+        android:textColor="#D9A566"
+        android:visibility="gone" />
+</LinearLayout>

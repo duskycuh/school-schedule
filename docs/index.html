@@ -1,0 +1,66 @@
+<!doctype html><html lang="ru"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Расписание — установка</title>
+<style>
+*{box-sizing:border-box}
+body{margin:0;background:#0A0A0B;color:#F2F2F3;font-family:-apple-system,Roboto,sans-serif;
+padding:28px 20px 40px;display:flex;flex-direction:column;align-items:center;min-height:100vh}
+h1{font-size:23px;margin:0 0 4px;letter-spacing:.01em}
+p.sub{color:#8B8B91;font-size:13.5px;text-align:center;max-width:380px;line-height:1.5;margin:0 0 22px}
+.card{width:100%;max-width:400px;background:#17171A;border:1px solid #27272C;border-radius:20px;
+padding:20px;margin-bottom:14px}
+.card h2{font-size:16.5px;margin:0 0 6px}
+.card p{color:#8B8B91;font-size:12.5px;line-height:1.55;margin:0 0 14px}
+.card .tag{display:inline-block;font-size:10px;letter-spacing:.08em;color:#0A0A0B;background:#EDEDEF;
+border-radius:6px;padding:2px 7px;margin-bottom:8px;font-weight:700}
+a.btn{display:block;padding:14px 18px;background:#EDEDEF;color:#0A0A0B;text-decoration:none;
+border-radius:13px;font-weight:700;font-size:14.5px;text-align:center}
+a.btn.sec{background:#24242A;color:#F2F2F3;border:1px solid #34343C}
+ul.feat{margin:0 0 14px;padding-left:18px;color:#8B8B91;font-size:12px;line-height:1.7}
+ul.feat b{color:#D8D8DC;font-weight:600}
+small{color:#5C5C63;font-size:11px;text-align:center;max-width:380px;line-height:1.65;margin-top:8px}
+a.lnk{color:#8B8B91;font-size:12px;text-decoration:none;border-bottom:1px solid #2E2E36}
+.shots{display:flex;gap:10px;justify-content:center;flex-wrap:wrap;margin-top:6px}
+.shots img{width:88px;border-radius:10px;border:1px solid #27272C}
+</style></head><body>
+<h1>Расписание</h1>
+<p class="sub">Время до звонка и следующий урок. Выбери свою версию.</p>
+
+<div class="card">
+  <h2>Для нашей школы</h2>
+  <p>Готовое расписание 2026–2027, классы 1–11.</p>
+  <ul class="feat">
+    <li><b>Замены</b> — правка урока на неделю</li>
+    <li><b>Режим учителя</b> — свои уроки по классам</li>
+    <li><b>Звонки, поиск, заметка, виджет</b></li>
+    <li><b>Три темы</b> и переключение 30/40 минут</li>
+  </ul>
+  <a class="btn" href="../apk/school-2.8.apk">Скачать</a>
+</div>
+
+<div class="card">
+  <span class="tag">ДЛЯ ЛЮБОЙ ШКОЛЫ</span>
+  <h2>Своё расписание</h2>
+  <p>Загружаешь своё расписание и звонки — приложение подстраивается под них.</p>
+  <ul class="feat">
+    <li><b>Вставить текстом</b> или из Excel</li>
+    <li><b>Файл от школы</b> — JSON или CSV</li>
+    <li><b>Есть фото?</b> — встроенный промпт для нейросети</li>
+    <li><b>Редактор уроков</b> и две недели</li>
+  </ul>
+  <a class="btn" href="../apk/universal-1.0.apk">Скачать</a>
+</div>
+
+<small>Телефон спросит разрешение «ставить из неизвестных источников» — разреши для браузера
+и нажми «Установить».</small>
+
+<div class="shots">
+  <a href="screen-main.png"><img src="screen-main.png" alt="тёмная"></a>
+  <a href="screen-light.png"><img src="screen-light.png" alt="светлая"></a>
+  <a href="screen-warm.png"><img src="screen-warm.png" alt="тёплая"></a>
+  <a href="uni-import.png"><img src="uni-import.png" alt="своё расписание"></a>
+</div>
+<div style="margin-top:14px">
+  <a class="lnk" href="screen-teacher.png">режим учителя</a>
+</div>
+</body></html>

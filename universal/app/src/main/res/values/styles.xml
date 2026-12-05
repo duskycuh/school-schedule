@@ -1,0 +1,88 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Тёмная (по умолчанию) -->
+    <style name="AppTheme" parent="@android:style/Theme.Material.NoActionBar">
+        <item name="android:windowBackground">@color/bg</item>
+        <item name="android:statusBarColor">@color/bg</item>
+        <item name="android:navigationBarColor">@color/bg</item>
+        <item name="android:textColorPrimary">@color/text</item>
+        <item name="android:textColorSecondary">@color/dim</item>
+        <item name="android:textColorHint">@color/faint</item>
+        <item name="android:colorAccent">@color/accent</item>
+        <item name="android:colorBackground">@color/bg</item>
+        <item name="android:popupBackground">@color/card</item>
+        <item name="app_bg">@color/bg</item>
+        <item name="app_bg_elev">@color/bg_elev</item>
+        <item name="app_card">@color/card</item>
+        <item name="app_card_hi">@color/card_hi</item>
+        <item name="app_line">@color/line</item>
+        <item name="app_text">@color/text</item>
+        <item name="app_dim">@color/dim</item>
+        <item name="app_faint">@color/faint</item>
+        <item name="app_accent">@color/accent</item>
+        <item name="app_good">@color/good</item>
+        <item name="app_warn">@color/warn</item>
+        <item name="app_bad">@color/bad</item>
+    </style>
+
+    <!-- Светлая -->
+    <style name="AppTheme.Light" parent="@android:style/Theme.Material.Light.NoActionBar">
+        <item name="android:windowBackground">@color/light_bg</item>
+        <item name="android:statusBarColor">@color/light_bg</item>
+        <item name="android:navigationBarColor">@color/light_bg</item>
+        <item name="android:textColorPrimary">@color/light_text</item>
+        <item name="android:textColorSecondary">@color/light_dim</item>
+        <item name="android:textColorHint">@color/light_faint</item>
+        <item name="android:colorAccent">@color/light_accent</item>
+        <item name="android:colorBackground">@color/light_bg</item>
+        <item name="android:popupBackground">@color/light_card</item>
+        <item name="app_bg">@color/light_bg</item>
+        <item name="app_bg_elev">@color/light_bg_elev</item>
+        <item name="app_card">@color/light_card</item>
+        <item name="app_card_hi">@color/light_card_hi</item>
+        <item name="app_line">@color/light_line</item>
+        <item name="app_text">@color/light_text</item>
+        <item name="app_dim">@color/light_dim</item>
+        <item name="app_faint">@color/light_faint</item>
+        <item name="app_accent">@color/light_accent</item>
+        <item name="app_good">@color/light_good</item>
+        <item name="app_warn">@color/light_warn</item>
+        <item name="app_bad">@color/light_bad</item>
+    </style>
+
+    <!-- Тёплая -->
+    <style name="AppTheme.Warm" parent="@android:style/Theme.Material.NoActionBar">
+        <item name="android:windowBackground">@color/warm_bg</item>
+        <item name="android:statusBarColor">@color/warm_bg</item>
+        <item name="android:navigationBarColor">@color/warm_bg</item>
+        <item name="android:textColorPrimary">@color/warm_text</item>
+        <item name="android:textColorSecondary">@color/warm_dim</item>
+        <item name="android:textColorHint">@color/warm_faint</item>
+        <item name="android:colorAccent">@color/warm_accent</item>
+        <item name="android:colorBackground">@color/warm_bg</item>
+        <item name="android:popupBackground">@color/warm_card</item>
+        <item name="app_bg">@color/warm_bg</item>
+        <item name="app_bg_elev">@color/warm_bg_elev</item>
+        <item name="app_card">@color/warm_card</item>
+        <item name="app_card_hi">@color/warm_card_hi</item>
+        <item name="app_line">@color/warm_line</item>
+        <item name="app_text">@color/warm_text</item>
+        <item name="app_dim">@color/warm_dim</item>
+        <item name="app_faint">@color/warm_faint</item>
+        <item name="app_accent">@color/warm_accent</item>
+        <item name="app_good">@color/warm_good</item>
+        <item name="app_warn">@color/warm_warn</item>
+        <item name="app_bad">@color/warm_bad</item>
+    </style>
+
+    <style name="CardTitle">
+        <item name="android:textSize">14sp</item>
+        <item name="android:textColor">?attr/app_dim</item>
+        <item name="android:letterSpacing">0.04</item>
+    </style>
+    <style name="CardValue">
+        <item name="android:textSize">26sp</item>
+        <item name="android:textStyle">bold</item>
+        <item name="android:textColor">?attr/app_text</item>
+    </style>
+</resources>
